@@ -1,6 +1,6 @@
 import React from "react";
 
-export const RoomList = ({}) => {
+export const RoomList = () => {
     return (
         <div className="roomList">
             

@@ -1,4 +1,3 @@
-
-const Headline = styled.Headline´
-color: blue;
-´;
+.dataFormular {
+    background-color: red;
+}
