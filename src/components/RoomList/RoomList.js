@@ -3,8 +3,6 @@ import React from "react";
 import css from "./RoomList.css";
 import {useHotelAPI} from "../Hooks/useHotelAPI";
 
-const imageSrc = "../../resources/images/orionthemes-placeholder-image.jpg";
-
 export const RoomList = (input) => {
 
     const {roomData, loading, error} = useHotelAPI(input.adultInput, input.childInput);
