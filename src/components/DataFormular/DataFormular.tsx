@@ -1,5 +1,5 @@
-import React, {useState} from "react";
-
+import React, { useState } from "react";
+import { Button, Form, FormControl, FormGroup, FormLabel } from "react-bootstrap";
 import "./DataFormular.css"
 
 interface dataFormularProps {
@@ -7,36 +7,36 @@ interface dataFormularProps {
     setChildren: (count: number) => void;
 }
 
-export const DataFormular = ({setAdults, setChildren}: dataFormularProps, ) => {
+export const DataFormular = ({ setAdults, setChildren }: dataFormularProps,) => {
 
     const [adultValue, setAdultVal] = useState(0);
     const [childValue, setChildVal] = useState(0);
 
     return (
-        <div className="dataFormular">
+        <Form className="dataFormular col-4">
             <h3>Hotel room search</h3>
 
-            <div className="form-wrapper">
+            <FormGroup className="form-wrapper">
                 <div className="input-slot">
-                    <label>No. of adults</label>
-                    <input id="adultCount" type="number" value={adultValue} onChange={e => setAdultVal(Number(e.target.value))}/>
+                    <FormLabel>No. of adults</FormLabel>
+                    <FormControl id="adultCount" type="number" defaultValue={adultValue} onChange={e => setAdultVal(Number(e.target.value))} />
                 </div>
                 <div className="input-slot">
-                    <label>No. of children</label>
-                    <input id="childrenCount" type="number" value={childValue} onChange={e => setChildVal(Number(e.target.value))}/>
+                    <FormLabel>No. of children</FormLabel>
+                    <FormControl id="childrenCount" type="number" defaultValue={childValue} onChange={e => setChildVal(Number(e.target.value))} />
                 </div>
                 <div className="input-slot">
-                    <label>Duration to stay in days</label>
-                    <input id="duration" type="number" value={0}/>
+                    <FormLabel>Duration to stay in days</FormLabel>
+                    <FormControl id="duration" type="number" defaultValue={0} />
                 </div>
 
-                <button className="searchButton" onClick={e => {
+                <Button className="searchButton" onClick={e => {
                     setAdults(adultValue);
                     setChildren(childValue.valueOf());
-                }}>Search</button>
+                }} children="Search" />
 
-            </div>
-        </div>
+            </FormGroup>
+        </Form>
     )
 }
 

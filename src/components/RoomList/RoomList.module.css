@@ -1,0 +1,25 @@
+.loadMessage{
+    color: green;
+    font-size: larger;
+}
+
+.errorMessage{
+    color: red;
+    font-size: larger;
+}
+
+.rooms {
+    align-content: space-between;
+    border: 1px solid black;
+    border-radius: 5px;
+    padding: 0.5rem;
+}
+
+.room {
+
+}
+
+.text {
+    justify-content: flex-start;
+    text-align: start;
+}
