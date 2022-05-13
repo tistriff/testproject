@@ -12,13 +12,18 @@ export function LoginContextProvider({ children }) {
     setIsLoggedIn(false);
   }, []);
 
+  const vorname = "Test"
+  const nachname = "User"
+
   const value = useMemo(
     () => ({
       isLoggedIn,
       logIn,
       logOut,
+      vorname,
+      nachname
     }),
-    [isLoggedIn, logIn, logOut]
+    [isLoggedIn, logIn, logOut, vorname, nachname]
   );
 
   // wrap the context around all children

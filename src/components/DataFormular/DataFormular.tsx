@@ -2,6 +2,8 @@ import React, { useState } from "react";
 import { Button, Form, FormControl, FormGroup, FormLabel } from "react-bootstrap";
 import "./DataFormular.css"
 
+const regex = /^(\d{2})\.(\d{2})\.(\d{4})$/;
+
 interface dataFormularProps {
     setAdults: (count: number) => void;
     setChildren: (count: number) => void;
@@ -11,6 +13,7 @@ export const DataFormular = ({ setAdults, setChildren }: dataFormularProps,) => 
 
     const [adultValue, setAdultVal] = useState(0);
     const [childValue, setChildVal] = useState(0);
+
 
     return (
         <Form className="dataFormular col-4">
