@@ -3,7 +3,7 @@ import { LoginContext } from "../../Provider/LoginContextProvider";
 import { Button } from "react-bootstrap";
 
 export const LoginButton = () => {
-    const { isLoggedIn, logIn, logOut } = useContext(LoginContext);
+    const { isLoggedIn, logIn, logOut, } = useContext(LoginContext);
 
     return (
         <div className="loginButton">

@@ -3,10 +3,10 @@ import { LoginContext } from "../../Provider/LoginContextProvider";
 
 
 export const Namen = () => {
-    const { isLoggedIn } = useContext(LoginContext);
+    const { isLoggedIn, vorname, nachname } = useContext(LoginContext);
     if(isLoggedIn) {
         return (
-            "Vorname Nachname"
+            `Hello ${vorname} ${nachname}`
         )
     }
     

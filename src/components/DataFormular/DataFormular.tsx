@@ -2,8 +2,6 @@ import React, { useState } from "react";
 import { Button, Form, FormControl, FormGroup, FormLabel } from "react-bootstrap";
 import "./DataFormular.css"
 
-const regex = /^(\d{2})\.(\d{2})\.(\d{4})$/;
-
 interface dataFormularProps {
     setAdults: (count: number) => void;
     setChildren: (count: number) => void;
@@ -16,7 +14,7 @@ export const DataFormular = ({ setAdults, setChildren }: dataFormularProps,) => 
 
 
     return (
-        <Form className="dataFormular col-4">
+        <Form className="dataFormular col-4" onSubmit={e => e.preventDefault()}>
             <h3>Hotel room search</h3>
 
             <FormGroup className="form-wrapper">

@@ -12,8 +12,8 @@ export function LoginContextProvider({ children }) {
     setIsLoggedIn(false);
   }, []);
 
-  const vorname = "Test"
-  const nachname = "User"
+  const vorname = "Test";
+  const nachname = "User";
 
   const value = useMemo(
     () => ({

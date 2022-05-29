@@ -18,7 +18,8 @@ export const useHotelAPI = (adultInput: number, childInput: number) => {
                     }
                     return result.json();
                 })
-                .then(result => setRoomData(result))
+                .then(result => setRoomData(result)
+                    )
                 .catch(e => {
                     setError(e);
                 })
